@@ -1,0 +1,10 @@
+<!doctype html><html lang="ur" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin — میرا اسٹور</title><link rel="stylesheet" href="/style.css"></head><body>
+<div id="login" class="login"><div class="loginBox"><h1>🔐 Admin Login</h1><p>صرف دکان کے مالک کے لیے</p><form id="loginForm"><input id="email" type="email" placeholder="Admin Email" required><input id="password" type="password" placeholder="Password" required><button class="btn">Login</button></form><p id="loginError"></p></div></div>
+<div id="dashboard" class="hidden"><header><a class="logo" href="/">میرا اسٹور</a><div><a class="btn small" href="/">Store</a> <button id="logout">Logout</button></div></header><main class="dash">
+<div class="dashHead"><div><small>ADMIN DASHBOARD</small><h1>آپ کی دکان</h1></div><button id="add" class="btn">+ نئی پروڈکٹ</button></div>
+<div id="stats" class="stats"></div>
+<section class="panel"><h2>Products</h2><div id="products"></div></section>
+<section class="panel"><h2>Orders</h2><div id="orders"></div></section>
+</main></div>
+<div id="productModal" class="modal"><div class="box"><button id="pmx">✕</button><h2 id="ptitle">نئی پروڈکٹ</h2><form id="productForm"><input name="name" placeholder="Product name" required><input name="category" placeholder="Category"><input name="price" type="number" placeholder="Price" required><input name="stock" type="number" placeholder="Stock" required><input name="image" placeholder="Image URL (optional)"><input id="imageFile" type="file" accept="image/*"><textarea name="description" placeholder="Description"></textarea><label><input name="active" type="checkbox" checked> Website پر دکھائیں</label><button class="btn">Save Product</button></form></div></div>
+<script src="/admin.js"></script></body></html>
